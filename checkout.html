@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Lumiere | Checkout</title>
+    <meta name="description" content="Checkout en 3 pasos: datos personales, direccion de entrega y pago con tarjeta." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+    <main id="main-content" class="page-shell">
+      <h1 class="section-title">Checkout seguro</h1>
+      <div class="steps" aria-label="Pasos de checkout">
+        <div class="step">1. Datos personales</div>
+        <div class="step">2. Direccion</div>
+        <div class="step">3. Tarjeta</div>
+      </div>
+
+      <form class="panel" aria-label="Formulario de pago">
+        <section>
+          <h2>Paso 1: Datos personales</h2>
+          <div class="form-grid">
+            <div class="field"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" required /></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required /></div>
+            <div class="field full"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel" required /></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Paso 2: Direccion de entrega</h2>
+          <div class="form-grid">
+            <div class="field full"><label for="direccion">Direccion</label><input id="direccion" name="direccion" required /></div>
+            <div class="field"><label for="ciudad">Ciudad</label><input id="ciudad" name="ciudad" required /></div>
+            <div class="field"><label for="codigo">Codigo postal</label><input id="codigo" name="codigo" required /></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Paso 3: Pago con tarjeta</h2>
+          <div class="form-grid">
+            <div class="field full"><label for="tarjeta">Numero de tarjeta</label><input id="tarjeta" name="tarjeta" inputmode="numeric" required /></div>
+            <div class="field"><label for="expira">Fecha de expiracion</label><input id="expira" name="expira" placeholder="MM/AA" required /></div>
+            <div class="field"><label for="cvv">CVV</label><input id="cvv" name="cvv" inputmode="numeric" required /></div>
+          </div>
+        </section>
+
+        <button class="btn" type="submit">Confirmar compra</button>
+      </form>
+    </main>
+    <div id="site-footer"></div>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
