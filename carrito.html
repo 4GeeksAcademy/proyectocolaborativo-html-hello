@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Lumiere | Carrito</title>
+    <meta name="description" content="Resumen completo de carrito con cantidades, subtotales y total final." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+    <main id="main-content" class="page-shell">
+      <h1 class="section-title">Tu carrito</h1>
+      <div class="two-col">
+        <section class="panel" aria-label="Productos anadidos">
+          <article style="display:grid;grid-template-columns:100px 1fr auto;gap:1rem;margin-bottom:1rem;align-items:center;">
+            <img src="https://picsum.photos/seed/cart1/200/250" alt="Abrigo Saint-Honore en carrito" style="width:100px;border-radius:10px;" />
+            <div><h2>Abrigo Saint-Honore</h2><p>Cantidad: 1</p></div>
+            <strong>EUR 420</strong>
+          </article>
+          <article style="display:grid;grid-template-columns:100px 1fr auto;gap:1rem;margin-bottom:1rem;align-items:center;">
+            <img src="https://picsum.photos/seed/cart2/200/250" alt="Blazer Montaigne en carrito" style="width:100px;border-radius:10px;" />
+            <div><h2>Blazer Montaigne</h2><p>Cantidad: 2</p></div>
+            <strong>EUR 480</strong>
+          </article>
+          <article style="display:grid;grid-template-columns:100px 1fr auto;gap:1rem;margin-bottom:1rem;align-items:center;">
+            <img src="https://picsum.photos/seed/cart3/200/250" alt="Vestido Opera en carrito" style="width:100px;border-radius:10px;" />
+            <div><h2>Vestido Opera</h2><p>Cantidad: 1</p></div>
+            <strong>EUR 360</strong>
+          </article>
+        </section>
+
+        <aside class="panel" aria-label="Totalizacion">
+          <h2>Resumen</h2>
+          <p>Subtotal: EUR 1260</p>
+          <p>Envio: EUR 0</p>
+          <p>Impuestos: EUR 95</p>
+          <hr />
+          <p><strong>Total: EUR 1355</strong></p>
+          <a class="btn" href="checkout.html">Ir al checkout</a>
+        </aside>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
